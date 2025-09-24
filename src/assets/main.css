@@ -1,0 +1,75 @@
+@import 'tailwindcss';
+@custom-variant dark (&:where(.dark, .dark *));
+
+* {
+  font-family: 'Montserrat', serif;
+}
+
+html {
+  background-color: #e0e8f6;
+  /* scroll-behavior: smooth; */
+}
+
+html.dark {
+  background-color: #1a1a1a;
+}
+
+.theme-checkbox-label {
+  --toggle-size: 16px;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  width: 60px;
+  height: 30px;
+  background-color: #efefef;
+  transition: background-color 0.4s ease;
+}
+
+.theme-checkbox-label::before {
+  content: '';
+  width: 22px;
+  height: 22px;
+  position: absolute;
+  top: 4px;
+  left: 6px;
+  background-color: #2a2a2a;
+  border-radius: 50%;
+  transition:
+    left 0.4s ease,
+    background-color 0.4s ease;
+}
+
+.theme-checkbox:checked + .theme-checkbox-label {
+  background-color: #2a2a2a;
+}
+
+.theme-checkbox:checked + .theme-checkbox-label::before {
+  left: 34px;
+  background-color: #efefef;
+}
+
+.scroll {
+  -webkit-animation: fadeInDown 500ms ease-in-out;
+  -moz-animation: fadeInDown 500ms ease-in-out;
+  -ms-animation: fadeInDown 500ms ease-in-out;
+  animation: fadeInDown 500ms ease-in-out;
+  -webkit-transition: all 500ms linear;
+  -moz-transition: all 500ms linear;
+  -ms-transition: all 500ms linear;
+  -o-transition: all 500ms linear;
+  transition: all 500ms linear;
+  box-shadow: 0 2px 10px #ccc;
+}
+
+@keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    -webkit-transform: translate3d(0, -100%, 0);
+    transform: translate3d(0, -100%, 0);
+  }
+  100% {
+    opacity: 1;
+    -webkit-transform: none;
+    transform: none;
+  }
+}
