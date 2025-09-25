@@ -71,7 +71,7 @@ const dataProject = [
     image: img,
     title: 'Dev Portfolio',
     content: 'PORTFOLIO_CONTENT',
-    link: '@@@@',
+    link: 'https://dev-portfolio-five-sooty.vercel.app/',
     tech: 'VueJS, Tailwind, Vuetify',
   },
 ]
