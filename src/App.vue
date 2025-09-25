@@ -163,7 +163,7 @@ onMounted(() => {
         <p class="mb-2">{{ $t('HELLO') }}</p>
         <p class="mb-2">{{ $t('I_AM') }}</p>
         <p class="mb-2 bg-gradient-to-r from-[#13B0F5] to-[#E70FAA] bg-clip-text text-transparent">
-          {{ $t('FRONTEND_ENGINEER') }}
+          {{ $t('FRONTEND_DEVELOPER') }}
         </p>
         <p class="mb-2">{{ $t('CONTENT') }}</p>
       </div>
