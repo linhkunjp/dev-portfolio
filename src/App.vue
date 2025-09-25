@@ -79,7 +79,7 @@ const dataProject = [
 const dataIcon = [ic1, ic2, ic3, ic4, ic5]
 const darkModeStore = useDarkModeStore()
 const modaltore = useModalStore()
-const { isTablet, isDesktop } = useDevice()
+const { isDesktop } = useDevice()
 
 const scrollToSection = (id: string) => {
   if (id == 'HOME') {
@@ -110,12 +110,12 @@ onMounted(() => {
     :style="{
       transition: 'max-width 2s ease',
     }"
-    class="bg-[#E0E8F6] dark:bg-[#1A1A1A] px-4 mx-auto lg:w-[970px] xl:w-full xl:max-w-[80%]"
+    class="bg-[#E0E8F6] dark:bg-[#1A1A1A] px-9 mx-auto lg:w-[970px] xl:w-full xl:max-w-[80%]"
   >
     <!-- Header -->
-    <div class="scroll fixed top-0 left-0 right-0">
+    <div class="scroll fixed top-0 left-0 right-0 z-8">
       <div
-        class="flex items-center justify-between py-6 bg-[#E0E8F6] dark:bg-[#1A1A1A] mx-auto lg:w-[970px] xl:w-full xl:max-w-[80%] px-4"
+        class="flex items-center justify-between py-6 bg-[#E0E8F6] dark:bg-[#1A1A1A] mx-auto lg:w-[970px] xl:w-full xl:max-w-[80%] px-9"
       >
         <MenuLanguage />
         <ul v-if="isDesktop" class="text-xl font-medium text-[#05050] flex gap-10">
@@ -156,7 +156,9 @@ onMounted(() => {
     </div>
 
     <!-- Introduce -->
-    <div class="flex items-center justify-between gap-20 py-6 !my-25 flex-col md:flex-row !mt-50">
+    <div
+      class="flex items-center justify-between lg:justify-around gap-20 py-6 !my-25 flex-col md:flex-row !mt-50"
+    >
       <div class="font-bold text-4xl text-[#42446E] dark:text-[#D9D9D9]">
         <p class="mb-2">{{ $t('HELLO') }}</p>
         <p class="mb-2">{{ $t('I_AM') }}</p>
@@ -174,8 +176,8 @@ onMounted(() => {
         <p class="text-[#42446E] dark:text-[#D9D9D9] font-bold text-3xl text-center mb-8">
           {{ $t('ABOUT_ME') }}
         </p>
-        <p class="text-[#666666]">{{ $t('CONTENT_1') }}</p>
-        <p class="text-[#666666]">{{ $t('CONTENT_2') }}</p>
+        <p class="text-[#666666] mb-3">{{ $t('CONTENT_1') }}</p>
+        <p class="text-[#666666] mb-3">{{ $t('CONTENT_2') }}</p>
         <p class="text-[#666666]">{{ $t('CONTENT_3') }}</p>
       </div>
     </div>
@@ -270,7 +272,7 @@ onMounted(() => {
   <!-- Footer -->
   <v-divider :thickness="2" class="border-opacity-75 !my-10" color="#484E53"></v-divider>
   <div
-    class="flex items-center justify-between pb-10 flex-col-reverse md:flex-row gap-8 px-4 mx-auto lg:w-[970px] xl:w-full xl:max-w-[80%]"
+    class="flex items-center justify-between pb-10 flex-col-reverse md:flex-row gap-8 px-9 mx-auto lg:w-[970px] xl:w-full xl:max-w-[80%]"
   >
     <p class="text-black dark:!text-[#D9D9D9] text-lg font-medium">@ 2025</p>
     <div class="flex items-center gap-3">
@@ -280,7 +282,7 @@ onMounted(() => {
     </div>
   </div>
 
-  <MenuModal v-if="isTablet" />
+  <MenuModal v-if="!isDesktop" />
 </template>
 
 <style scoped></style>
