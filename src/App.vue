@@ -55,7 +55,7 @@ const dataTech = [
 const dataProject = [
   {
     image: img,
-    title: 'Tsun Shop Clone',
+    title: 'Tsun Shop',
     content: 'TSUN_CONTENT',
     link: 'https://tsun-shop-frontend.vercel.app/',
     tech: 'VueJS, Tailwind, Typescript, NodeJS',
